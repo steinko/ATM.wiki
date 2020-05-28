@@ -1,0 +1,149 @@
+Software Architecture ATM
+
+
+## Purpose of the document
+
+This documnet decribes  the system architecture and how the system architecture impacts the development and operation od the ATM ITsystem
+
+## Goal of Software Arcitecture
+To minimize the human resources required to develop and operate the required IT system.
+
+## Introduction
+The measure to design quality (structure quality) is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is ba
+ 
+
+Architecture of a software product is the shape those that developed and operate it. The form of that shape is the division of that system into components, the arrangment of those component, and the way inn those component communicate communicate with each other.
+
+The purpose of the shape is to facilitate the development,  deployment, operation, and maintaince of the software system contain within it.
+
+The strategy behind the facilitation is to leave as many options open as possible, for as long as possible.
+
+The primary purpose of architecture is to support the lifecycle of the system. Good architecure make the system easy to understand, easy to develope, easy to maintain and easy to deploy. The ultimate goal is to minimise the liftime cost of the system and maximise the programmer productivity.
+
+The ATM system will be a enterprise software system. Enterprise software system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
+
+Enterprise software should satisfy the needs of an organization.
+
+Some of the problems with development of a enterprise software system are
+	•	The complexity and fragmentation of IT landscapes
+	•	Ever-changing business processes and requirements
+	•	The need to learn and integrate new technologies, such as big data, cloud, etc.
+	•	Lack of engament from stakeholdes
+	•	Difficult to change the legacy systemes. The cost of implementing chaned requirments can  overtake the buisnesss value.
+	•	Much of the software development resources is used to replace legacy systems
+
+To solve theese problems do we need to 
+
+Increase Efficiency
+
+Decrease Time To Market
+The system must be maintainablility, te
+
+Increase Productivity
+	•	Easye to to changes mainttainablity, 
+	•	
+
+Increase Visisbility 
+	•	Quality
+	•	Report from the automatic test exeution
+	•	Code quality repotrting
+	•	Progress
+	•	Repoort on  definition done 
+
+Increase Agility
+
+
+
+In order to know what to develope must the need be expressed in needs in requirments.
+
+
+Want to develope the system in java.
+
+Alternative framworks
+JEE
+
+
+The quality attributes is affected by the software development prosess, desing, implementaion , and deployment.
+
+Development of the Architecture
+Started with the domain model as pojo, the cucumber scenario as automatic spesification and system test,  junit as unit and integration test. All the code was defined in one project
+
+Added win in the same project
+
+Wanted to store the data persistent. Seleted use of the spring jpa to avoid a lot of boiler plate programing(productivity, reliability, maintainability, portability)-
+
+
+
+Wanted to web as gui (Split into multimodel project, selected wicket as the web framwork ( Testability, Reliability,Maintainability)
+
+The   copling between wicket and spring frame work need serialisation of the domain objectes. This serialisation gave problems. Needed to introduce use of a interface and dependency inversion of the ATM class. ( portability, testability) lower productability when learning how to use the mechanisme.(Dificult to understand how the @Autowire work
+
+Neded Mocks to test the service layer unit test. Selected mockito because it was integrated in spring . 
+
+Wanted to use heroku as plattform for staging and production of for the web part of the sysytem. The couplin of web and domain in one component and aplication context made i to slow when booting in Heroku. Spliting the system into two components, each component running on their own prosess and communication with reactive communication( faster boot of web, lower performance, components with lower use of memory for each (distributed communication)
+
+
+
+Non functional requirment
+
+Portability
+
+Testability
+
+Maintainability
+	•	Analysebility
+	•	Testability
+
+Reliability
+	•	Maturity
+	•	Freqent Automatic Regression testing( Bug repellent)
+
+Efficiency
+
+Time To Market
+The system must be maintainablility, te
+
+Productivity
+	•	Easye to to changes mainttainablity, 
+Visisbility 
+	•	Quality
+	•	Report from the automatic test exeution
+	•	Code quality repotrting
+	•	Progress
+	•	Repoort on  definition done 
+
+Agility
+	•	Maintainaable,Testability
+	•	Test
+
+
+
+
+Principels:
+	•	Don’t distribute before it is nessesary
+	•	Take arcitecural decition as late as posibble
+	•	Try desing the system so that few architctual decition is needed (flexible system)
+	•	Use java as much as possible
+	•	Use open software as much as possible
+	•	Replace problem parts 
+	•	Support cross functional team that completes features on by one
+	•	Use product that have a large community and amongst the most used.
+	•	Possibility  to delivery often
+	•	Keep the testcode out of production code
+	•	As much as possible of configuration in code instead of file or annotation
+	•	Keep mocking at a mininmum
+	•	Write test first 
+	•	Test are eksampels
+	•	State verification
+	•	Fixturedesing by a test to test  basis
+	•	Test one at the time
+	•	Test is basis for the next layer
+	•	Declare with import all dependencies of the class
+	•	Itrative and incrementail quantification of the quality attributes
+	•	
+
+
+
+
+With the model can a bank manage bank accounts for customer, and customers can  interact with the ATM. The ATM class handle the states for interacting with customer for withdraw of money. The GUI and the system tests communicate with ATM class.
+The BankAccount and Customer are Entities (Evans, 2004) identified Bank Account by id and  Customer by customer number. This system is created for one bank so class Bank will be a Singleton (Gamma, 1995).  
