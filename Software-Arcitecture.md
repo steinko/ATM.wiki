@@ -146,4 +146,55 @@ Principels:
 
 
 With the model can a bank manage bank accounts for customer, and customers can  interact with the ATM. The ATM class handle the states for interacting with customer for withdraw of money. The GUI and the system tests communicate with ATM class.
-The BankAccount and Customer are Entities (Evans, 2004) identified Bank Account by id and  Customer by customer number. This system is created for one bank so class Bank will be a Singleton (Gamma, 1995).  
+The BankAccount and Customer are Entities (Evans, 2004) identified Bank Account by id and  Customer by customer number. This system is created for one bank so class Bank will be a Singleton (Gamma, 1995). 
+
+
+Software Arcitecture
+
+Goal: To minimize the human resources required to develop and operate the required IT system.
+
+The measure to design quality (structure quality) is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is bad 
+
+Use of frameworks the are use by many  and have a county the developer
+
+Support achievement of  devops goals
+
+Maiintinablire
+Leranability
+Testability
+Performance
+Security
+
+Ease of automation.
+
+Evelutionalt architectire
+
+12 Factore Arcitecture
+
+All code, configuration and documentation should be stored in a version controll system
+
+Layered Architecture
+  Presentation Layer  
+       (React /Javascript)
+       
+       
+Controll (REST)
+Service
+Domain
+Data
+
+Compinents
+    ATM presentaion Laure
+    ATM Microservice
+    Bank Microservice
+
+
+
+MicroService
+    ATM
+    Bank
+
+
+Vise kall struktur
+Domain Model
+Deployment Model 
