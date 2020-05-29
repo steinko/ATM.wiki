@@ -9,7 +9,9 @@ This documnet decribes  the system architecture and how the system architecture 
 To minimize the human resources required to develop and operate the required IT system.
 
 ## Introduction
-The measure to design quality (structure quality) is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is ba
+
+Software Architecture represents the significant dessing descision that shape a IT system where significat in is measured in cost of change. 
+The measure to structural quality is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is ba
  
 
 Architecture of a software product is the shape those that developed and operate it. The form of that shape is the division of that system into components, the arrangment of those component, and the way inn those component communicate communicate with each other.
