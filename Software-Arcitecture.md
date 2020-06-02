@@ -56,6 +56,8 @@ Increase Agility
 
 
 
+
+
 In order to know what to develope must the need be expressed in needs in requirments.
 
 
@@ -115,7 +117,8 @@ Visisbility
 	•	Repoort on  definition done 
 
 Agility
-	•	Maintainaable,Testability
+	•	Maintainaable,
+Testability
 	•	Test
 
 
@@ -142,7 +145,15 @@ Principels:
 	•	Test is basis for the next layer
 	•	Declare with import all dependencies of the class
 	•	Itrative and incrementail quantification of the quality attributes
-	•	
+	•	SOLID
+                   The Singel Responsiblility Principle
+                   Open-Close Principle
+                   The Liskov Substitution Principles
+                   The Interface Substitution Principles
+                   The interface Segregation Principles
+                   The Dependicy Inversion Principles
+
+
 
 
 
@@ -162,6 +173,9 @@ Use of frameworks the are use by many  and have a county the developer
 Support achievement of  devops goals
 
 Maiintinablire
+  Tolerate change
+  Easy to undertsad
+  Basis for compnents that can be used in many sofware system
 Leranability
 Testability
 Performance
@@ -172,6 +186,7 @@ Ease of automation.
 Evelutionalt architectire
 
 12 Factore Arcitecture
+Solid Principles
 
 All code, configuration and documentation should be stored in a version controll system
 
@@ -183,7 +198,7 @@ Layered Architecture
 Controll (REST)
 Service
 Domain
-Data
+Repository
 
 Compinents
     ATM presentaion Laure
