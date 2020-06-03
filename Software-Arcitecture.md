@@ -94,6 +94,14 @@ Portability
 
 Testability
 
+Improved testability
+of dependent classes 
+
+CustomerService class holds reference to the CustomerRepository interface. FixedDepositJdbcDao and FixedDepositHibernateDao are concrete
+implementation classes of CustomerRepository interface.  Unit testing of CustmerService class, you can substitute a mock implementation of CustmerRepository interface.  The  unit test doesn’t require a database. If the CustmerService class had direct reference to FixedDepositJdbcDao or FixedDepositHibernateDao
+class, testing FixedDepositService class would have required setting up a database for testing purposes. This shows that by using a mock implementation of dependency interface, you can save the effort
+to setup the infrastructure for unit testing your dependent classes. 
+
 Maintainability
 	•	Analysebility
 	•	Testability
