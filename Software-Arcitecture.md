@@ -3,35 +3,35 @@ Software Architecture ATM
 
 ## Purpose of the document
 
-This documnet decribes  the system architecture and how the system architecture impacts the development and operation od the ATM ITsystem
+This documnet decribes the software architectur, how the architecure fullfill the requirments and how the system architecture impacts the development and operation od the ATM ITsystem
 
 ## Goal of Software Arcitecture
 To minimize the human resources required to develop and operate the required IT system.
 
 ## Introduction
 
-Software Architecture represents the significant dessing descision that shape a IT system where significat in is measured in cost of change. 
-The measure to structural quality is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is ba
+Software Architecture represents the significant desing descision that shape a IT system where significant in is measured in cost of change. 
+The measure to structural quality is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is bad.
  
 
-Architecture of a software product is the shape those that developed and operate it. The form of that shape is the division of that system into components, the arrangment of those component, and the way inn those component communicate communicate with each other.
+Architecture of a software product is shaped by those that developed and operate it. The form of that shape is the division of that system into components, the arrangment of those component, and the way inn those component communicate communicate with each other.
 
 The purpose of the shape is to facilitate the development,  deployment, operation, and maintaince of the software system contain within it.
 
 The strategy behind the facilitation is to leave as many options open as possible, for as long as possible.
 
-The primary purpose of architecture is to support the lifecycle of the system. Good architecure make the system easy to understand, easy to develope, easy to maintain and easy to deploy. The ultimate goal is to minimise the liftime cost of the system and maximise the programmer productivity.
+The primary purpose of architecture is to support the lifecycle of the system. Good architecure make the system easy to understand, easy to develope, easy to maintain and easy to deploy. The ultimate goal is to minimise the liftime cost of the system and maximise the development and operation productivity.
 
-The ATM system will be a enterprise software system. Enterprise software system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
+The ATM system will be an enterprise software system. Enterprise software system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
 
 Enterprise software should satisfy the needs of an organization.
 
-Some of the problems with development of a enterprise software system are
+Some of the problems that can occure when one develope and operate  of a enterprise software system are
 	•	The complexity and fragmentation of IT landscapes
 	•	Ever-changing business processes and requirements
 	•	The need to learn and integrate new technologies, such as big data, cloud, etc.
-	•	Lack of engament from stakeholdes
-	•	Difficult to change the legacy systemes. The cost of implementing chaned requirments can  overtake the buisnesss value.
+	•	Lack of engament from stakeholders
+	•	Difficult to change the legacy IT systems. The cost of implementing changed requirements can  get higher than the buisnesss value.
 	•	Much of the software development resources is used to replace legacy systems
 
 To solve theese problems do we need to 
@@ -43,7 +43,8 @@ The system must be maintainablility, te
 
 Increase Productivity
 	•	Easye to to changes mainttainablity, 
-	•	
+	•	Testablity
+                Deployability
 
 Increase Visisbility 
 	•	Quality
@@ -80,15 +81,24 @@ Wanted to store the data persistent. Seleted use of the spring jpa to avoid a lo
 
 Wanted to web as gui (Split into multimodel project, selected wicket as the web framwork ( Testability, Reliability,Maintainability)
 
-The   copling between wicket and spring frame work need serialisation of the domain objectes. This serialisation gave problems. Needed to introduce use of a interface and dependency inversion of the ATM class. ( portability, testability) lower productability when learning how to use the mechanisme.(Dificult to understand how the @Autowire work
 
 Neded Mocks to test the service layer unit test. Selected mockito because it was integrated in spring . 
 
-Wanted to use heroku as plattform for staging and production of for the web part of the sysytem. The couplin of web and domain in one component and aplication context made i to slow when booting in Heroku. Spliting the system into two components, each component running on their own prosess and communication with reactive communication( faster boot of web, lower performance, components with lower use of memory for each (distributed communication)
-
-
 
 Non functional requirment
+
+Deplployaility
+  Compoent cohesion principles
+     The Reuse/Relase Equivivalence Principle (Group for reuse)
+        The grannule of reuse is the grannule of relase.
+       
+     The common closure principle (Group for maintance)
+        Gather into the component those classes that change for the same reasons and at the same times. Separate into different components those classes that change at different times and  for different reasons.
+     The common reuse principle (Split to avoid uneeded relases)
+       Do not force users of a component to depend on things they don't need.
+
+Focus on REP and CRP . To many components are impacted when simple changes are made.
+Focus on CCP and REP To many uneeded relases to be generated.
 
 Portability
 
