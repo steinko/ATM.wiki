@@ -253,6 +253,23 @@ between the development and operations teams. That’s a lot simpler and saves a
 time. Better yet, it leads to more robust software through testing of the deployment
 environment before release.
 
+deploying a Docker container to
+a heterogeneous mix of cloud providers at the same time. This kind of orchestration
+has not been easy before, and it seems likely that as these major companies continue
+to invest in the platform, the support and tooling will improve correspondingly.
+So that covers Docker containers and tooling, but what about OS vendor support and
+adoption? The Docker client runs directly on most major operating systems, but
+because the Docker server uses Linux containers, it does not run on non-Linux systems.
+Docker has traditionally been developed on the Ubuntu Linux distribution, but
+most Linux distributions and other major operating systems are now supported
+where possible.
+When Docker was barely two years old, it already had broad support across many
+platforms. With the creation of The Open Container Initiative in June of 2015, there
+is a lot of hope for a well-developed indsutry standard for containers and Docker’s
+continued growth into the future.
+
+
+
 
     3 Thired solution
     Docker
