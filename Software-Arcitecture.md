@@ -18,7 +18,7 @@ Architecture of a software product is shaped by those that developed, deploy and
 The strategy is to leave as many options open as possible, for as long as possible.
 Good architecure make the system easy to understand, easy to develope, easy to maintain and easy to deploy. The ultimate goal is to minimise the liftime cost of the system and maximise the development and operation productivity.
 
-The ATM system will be an enterprise software system. Enterprise software system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
+The ATM system will be an enterprise IT system. Enterprise IT system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
 
 Enterprise software should satisfy the needs of an organization.
 
@@ -30,7 +30,17 @@ Some of the problems that can occure when one develope and operate  of a enterpr
 	•	Difficult to change the legacy IT systems. The cost of implementing changed requirements can  get higher than the buisnesss value.
 	•	Much of the software development resources is used to replace legacy systems
 
-To solve theese problems do we need to 
+## Deployment Problems
+Our experience has shown that deploying a brand new software product into production
+can take the better part of a week for a complex new IT system.That’s not very productive,
+and even though DevOps practices work to alleviate some of the barriers, it often
+requires a lot of effort and communication between teams of people. This process can
+often be both technically challenging and expensive, but even worse, it can limit the
+kinds of innovation that development teams will undertake in the future. If deploying
+software product is hard, time-consuming, and requires resources from another team, then
+team members will often build everything into the existing application in order to avoid
+suffering the new deployment penalty
+
 
 Increase Efficiency
 
@@ -214,7 +224,43 @@ Domain
 Repository
 
 Compinents
-    ATM presentaion Laure
+provides a clean separation of responsibilities
+and encapsulation of dependencies, which results in a boost in productivity. It
+also allows fine-grained control by putting team members in
+control of everything, down to the OS distribution on which they ship their software product.
+get the job done, while still being built from interchangeable parts that can easily be
+swapped in and out to support custom solutions.
+By using an image repository as the hand-off point, Docker allows the responsibility
+of building the application image to be separated from the deployment and operation
+of the container.
+What this means in practice is that development teams can build their application
+with all of its dependencies, run it in development and test environments, and then
+just ship the exact same bundle of application and dependencies to production.
+Because those bundles all look the same from the outside, operations engineers can
+then build or install standard tooling to deploy and run the applications
+tools to come with everything most people need to
+Deployment prosess
+
+1. Developers build the Docker image and ship it to the registry.
+2. Operations engineers provide configuration details to the container and provision
+resources.
+3. Developers trigger deployment.
+
+This is possible because Docker allows all of the dependency issues to be discovered
+during the development and test cycles. By the time the application is ready for first
+deployment, that work is done. And it usually doesn’t require as many handovers
+between the development and operations teams. That’s a lot simpler and saves a lot of
+time. Better yet, it leads to more robust software through testing of the deployment
+environment before release.
+
+
+    3 Thired solution
+    Docker
+       Deployabe
+       Prodictive (Easuere 
+       Reliability 
+       Portability Easier to places in different eneviromet (Os, Programming laguage, isolated)
+    ATM presentaion Thires
     ATM Microservice
     Bank Microservice
 
