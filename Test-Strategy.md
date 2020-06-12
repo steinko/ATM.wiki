@@ -1,3 +1,8 @@
+# Goals
+to deliver high-quality software at an accelerated rate by keeping the cost to a minimum. 
+to obtain immediate feedback on the business risks associated with a software release.
+
+# Principles
 All has the responsibility of quality
 
 The test aiyomation tools that are use should bee using should automate in the same language as development
@@ -12,7 +17,17 @@ Not developer and Tester rolse
 All team members should do testing
 
 All code shod be coved by black box testing
+#Practices
+ATDD/BDD/TDD
+System Test
+Acceptance Tests
+Contract Tests
+Integration Test
+Unit Tests
+Static Test
+Measure Code Quality
 
+# Tools
 Measure Code Quality
 SonarCloud
 
