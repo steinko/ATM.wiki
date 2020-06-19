@@ -7,3 +7,5 @@ All test should pass before a new increment
 ATDD/BDD/TDD Outside In
 Mocking not implemented functionality
 Verify states
+
+https://www.growingagile.co.za/wp-content/uploads/2015/04/TestingManifesto.jpg
