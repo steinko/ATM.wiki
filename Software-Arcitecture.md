@@ -160,7 +160,11 @@ Principels:
 	•	Test is basis for the next layer
 	•	Declare with import all dependencies of the class
 	•	Itrative and incrementail quantification of the quality attributes
-	•	SOLID
+	•	SOLID principles tells us how to arrange our functions and data structures into classes and how classes should be interconnected. Class is a coupled grouping of function and data. The goal of the principles is the creation of mid-level software stuctures that:
+* Tolerate change
+* Are easy to understand
+* Are the basis of components that can be used to many software systems
+ 
                    The Singel Responsiblility Principle
                    Open-Close Principle
                    The Liskov Substitution Principles
