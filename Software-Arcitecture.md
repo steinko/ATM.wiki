@@ -284,7 +284,14 @@ continued growth into the future.
        Reliability 
        Portability Easier to places in different eneviromet (Os, Programming laguage, isolated)
     ATM presentaion Thires
+        Enviroment
+        Logging
+        
+    
     ATM Microservice
+        Enviroment
+        Logging
+        
     Bank Microservice
 
 
