@@ -286,11 +286,15 @@ continued growth into the future.
     ATM presentaion Thires
         Enviroment
         Logging
+        Mocking
+        Test Result Reporting
         
     
     ATM Microservice
         Enviroment
         Logging
+        Mocking
+        Test Result Reporting
         
     Bank Microservice
 
@@ -302,5 +306,8 @@ MicroService
 
 
 Vise kall struktur
+Unit Test
+Integraion Test
+API Test
 Domain Model
 Deployment Model 
