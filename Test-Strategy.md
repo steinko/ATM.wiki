@@ -1,5 +1,6 @@
 # Goals
-to deliver high-quality software at an accelerated rate by keeping the cost to a minimum. 
+to deliver high-quality software at an accelerated rate 
+to keeping the cost to a minimum. 
 to obtain immediate feedback on the business risks associated with a software release.
 
 # Principles
