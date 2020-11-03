@@ -319,7 +319,10 @@ Impl
 ### Prinicpels
 ### Arhitecture Pattern
 Broker
-Decople and interoperating components rather than monolitic application result in greater flexibility, maintainabilty and changeability (s 100 POSA). By partision functionality into independent components the system becomes potential distributable and scaleable
+Decople and interoperating components rather than monolitic application result in greater flexibility, maintainabilty and changeability (s 100 POSA). By partision functionality into independent components the system becomes potential distributable and scaleable 
+WWW Browser http request frontend component, websereer React Componenets HTML/Javascript 
+Javascript Fetch, REST , HTTP (Frontend Component,Pods Node, Backend Service, Bakend Pod, Node Compoenet, Spring Boot  RestController, Java)  
+
 Grater 
 ### Component
 ## Domain Driven Desing
