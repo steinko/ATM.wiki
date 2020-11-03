@@ -306,8 +306,33 @@ MicroService
 
 
 Vise kall struktur
-Unit Test
-Integraion Test
-API Test
+
+
+
 Domain Model
 Deployment Model 
+Impl
+
+
+## Kubernetes Pattern
+## Microservice
+### Prinicpels
+### Arhitecture Style 
+## Domain Drven Desing
+## Clean Code
+## Clean Architecture
+
+## Architecture Pattern
+
+Layer
+Frontend Controller
+Repository
+Model View Controller
+Service
+Broker
+Session?
+Transaction
+
+
+
+
