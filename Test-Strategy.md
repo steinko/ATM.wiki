@@ -7,10 +7,10 @@
 * All has the responsibility of quality
   * Everyone is encouraged to develop an understanding of the requirements and what testing is required. 
   * Everyone is supported to perform testing, through exploration or by executing test automation. 
-  * Everyone responds to problems rapidly, whether reported by an individual or a continuous integration server. 
-  * The test aiyomation tools that are use should bee using should automate in the same language as development
+  * Everyone responds to problems rapidly, whether reported by an individual or by the CI/CD pipeline. 
+  * The test automation tools that are use should bee using should automate in the same language as development
   * The test automation too should be integration in the development environment.
-  * Easy to to integerate in the devops cycle
+  * Easy to to integrate in the CD/CI pipleline
   * Select Tool the are use by many and have a community that developed
   * We use peer reviews of our proposed changes to gain whatever assurance is needed that our changes will operate as designed. 
   * We automate as much of the quality checking typically performed by a QA or Information Security department as possible. 
