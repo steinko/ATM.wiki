@@ -317,8 +317,10 @@ Impl
 ## Kubernetes Pattern
 ## Microservice
 ### Prinicpels
-### Arhitecture Style 
-## Domain Drven Desing
+### Arhitecture Pattern
+Broker
+### Component
+## Domain Driven Desing
 ## Clean Code
 ## Clean Architecture
 
@@ -329,7 +331,6 @@ Frontend Controller
 Repository
 Model View Controller
 Service
-Broker
 Session?
 Transaction
 
