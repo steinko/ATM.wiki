@@ -7,7 +7,7 @@
 
 
 # Goals
-* to deliver It system with known  and excpected quality 
+* to deliver IT system with known and excpected quality 
 * to freqent find out the quality of the IT system 
 * to keeping the cost of testing to a minimum. 
 * to obtain immediate feedback on the business risks associated with a IT system.
@@ -20,7 +20,8 @@
   * The test automation tools that are use should bee using should automate in the same language as development
   * The test automation tools should be integration in the development environment.
   * The test automation tools should be easy to to integrate in the CD/CI pipleline
-  * The test automation tool should be use in by many and has a large community that develope the tool
+  * Use Open Source Tools should be the first choise before COST tool. Make tools self is the last solution. 
+  * The test automation tool should be use in by many. has a large community that develope the tool, good documentaion, tutorials and courses
   * Use peer reviews of our proposed changes to gain whatever assurance is needed that our changes will operate as designed. 
   * All team members automate as much of the quality checking, that typically performed by a QA or Information Security department ,as possible. 
   * Instead of team members needing to request or schedule a test to be run, these tests can be performed on demand by every team members, enabling team members to quickly test their own code and even deploy those changes into production themselves.
@@ -64,20 +65,25 @@ Unit Tests
 Static Test
 Measure Code Quality
 
-Test strategy must be adapted to the teams competence. 
-What skills and experience have the team members?
-Who need the automation and why?
-What goals are you trying to achive?
-What is the greatest area of pain?
-What is the greates area of bordom?
-Can you get code deployed in order to test it?
-Do team members feel confident about changing the code?
-Start automation where there is bigest pain?
-How do we balance the need for automation with the costs?
-Dose the tool provide the result you need right now?
-Dose it provide an adequate reurn of the resources needed ti use it for automation?
-Are everyone on the team happy with them?
-Are you missing problems because you dont have the right tools?
+* Test strategy must be adapted to the teams competence. 
+* What skills and experience have the team members and stakholders?
+* Who need the automation and why?
+* What goals are you trying to achive?
+* What is the greatest area of pain?
+* What is the greates area of bordom?
+* Can you get code deployed in order to test it?
+* Do team members feel confident about changing the code?
+* Start automation where there is bigest pain?
+* How do we balance the need for automation with the costs?
+* Dose the tool provide the result you need right now?
+* Dose it provide an adequate return of the resources needed ti use it for automation?
+* Are everyone on the team happy with them?
+* Are you missing problems because you dont have the right tools?
+* What resources is needed for implementing and use of the tool?
+* What impact will the tool have on productivity and velocity?
+* What risk dose it pose?
+* What will it allow you to do that in the long term that cant do now?
+
 
 
 Continuose Integration running a robust test suite of unit tests is the first test toward automating other tests. Code that continually refactor for maintainability will help increase the ROI of automation. Refactoring cant happend without good unit test coverage. To find out the coverage one need a 
@@ -178,4 +184,6 @@ Selenium, Jets, JavaScript
 Formal Training
 On The job Training
 Retrospective/ Continuose Improvment
+Use of enginering sprints for evaluation
+Spike
 
