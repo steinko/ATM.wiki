@@ -71,8 +71,26 @@ Compare to test that are recorded and/or test throu GUI are scripeted API test t
 + Can be prebuild
 + Simple and cheap tools
 - More skill required 
++ Open Source Tools
 
-Some few acceptence test will be 
+Compared to recording gui test tools are Scripte GUI tests toolds:
+- Somwhat more fragile than API scripted test tools 
+- Higher maintance costs scripted test tools
+- More skilled required than recoding gui tools
++ Can be prebuild
++ GUI is the API
++ Mostly open source tools 
+
+The test tools should be used in the 
+* Frontend 
+> React  
+> Javascript  
+backend  
+Spring Boot 
+Java
+API
+REST 
+
 
 Measure Code Quality
 SonarCloud
