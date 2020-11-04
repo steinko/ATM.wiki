@@ -74,11 +74,17 @@ Can you get code deployed in order to test it?
 Do team members feel confident about changing the code?
 Start automation where there is bigest pain?
 How do we balance the need for automation with the costs?
+Dose the tool provide the result you need right now?
+Dose it provide an adequate reurn of the resources needed ti use it for automation?
+Are everyone on the team happy with them?
+Are you missing problems because you dont have the right tools?
+
 
 Continuose Integration running a robust test suite of unit tests is the first test toward automating other tests. Code that continually refactor for maintainability will help increase the ROI of automation. Refactoring cant happend without good unit test coverage. To find out the coverage one need a 
 
 # Tools
-Choises of tools is strategic descitions. To use the tool one needs huge investments in skill building. Once many test is written convering to a new tool needs huge investments. Automate tests should be scripted not recorded. As much as possible of the application should be tested in API not trough the GUI. 
+Choises of tools is strategic descitions. To use the tool one needs huge investments in skill building. Once many test is written convering to a new tool needs huge investments. If the team is new to agile development,or working on  a brand-new software product, you might be faced with choosing tools and setting up tests enviroment during the early iterations, when you also mitght working with high-risk stories. Dont expect to be able to deliver much buisness value if you are still creating your test infrastructure. Plan in lots of time for evaluatong tools, setting up build process, and experimenting with different test appoaces.
+ Automate tests should be scripted not recorded. As much as possible of the application should be tested in API not trough the GUI. 
 
 Compare to test that are recorded and/or test throu GUI are scripeted API test tools:
 + Robust
