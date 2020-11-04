@@ -174,3 +174,7 @@ API Test
 System Test / GUI
 Selenium, Jets, JavaScript
 
+
+Formal Training
+On The job Training
+
