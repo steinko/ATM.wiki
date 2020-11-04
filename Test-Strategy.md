@@ -45,15 +45,35 @@ Automated tests should be:
 All code shod be coved by black box testing
 #Practices
 ATDD/BDD/TDD
+## Test Types
+
 System Test
-Acceptance Tests
+## Acceptance Tests 
+These test should be develope in a cooperation beween stakholders and team members.
+Automated in same programming language as use for developmemt.
+### Test of the functionality by testing the GUI
+These test should be develope in a cooperation beween stakholders and team members
+Exeutable Spesification 
+
+### Test of the functionality by testing the REST API
 Contract Tests
-Integration Test
+Component  Test
 Unit Tests
+
 Static Test
 Measure Code Quality
 
 # Tools
+Choises of tools is strategic descitions. To use the tool one needs huge investments in skill building. Once many test is written convering to a new tool needs huge investments. Automate tests should be scripted not recorded. As much as possible of the application should be tested in API not trough the GUI. 
+Compare to test that are recorded and/or test throu GUI are scripeted API test tools:
++ Robust
++ More Manitainable
++ Can be prebuild
++ Simple and cheap tools
+- More skill required 
+
+Some few acceptence test will be 
+
 Measure Code Quality
 SonarCloud
 
@@ -72,6 +92,7 @@ Jacoco
 Jest Covarag?
 
 Unit Test
+Use of Scripted test
   Sping Boot Test
   Junit 
   Mockito
