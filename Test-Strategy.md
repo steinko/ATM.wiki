@@ -27,6 +27,7 @@
       * good documentaion, 
       * good tutorials and courses
       * good support
+      * often relase of new features 
   * Use peer reviews of our proposed changes to gain whatever assurance is needed that our changes will operate as designed. 
   * All team members automate as much of the quality checking, that typically performed by a QA or Information Security department ,as possible. 
   * Instead of team members needing to request or schedule a test to be run, these tests can be performed on demand by every team members, enabling team members to quickly test their own code and even deploy those changes into production themselves.
