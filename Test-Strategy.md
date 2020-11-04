@@ -1,3 +1,11 @@
+## Test Strategy should answer the questions
+* What kind of test to automate?
+* What tools to use to automate them?
+* How to mange the text fixture?
+* How to ensure that the system is easy to test?
+* How the tests interacts with the SUT?
+
+
 # Goals
 * to deliver high-quality software at an accelerated rate 
 * to keeping the cost to a minimum. 
