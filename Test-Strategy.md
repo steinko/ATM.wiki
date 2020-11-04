@@ -7,23 +7,23 @@
 
 
 # Goals
-* to deliver high-quality software at an accelerated rate 
-* to keeping the cost to a minimum. 
-* to obtain immediate feedback on the business risks associated with a software release.
+* to deliver It system with known  and excpected quality 
+* to freqent find out the quality of the IT system 
+* to keeping the cost of testing to a minimum. 
+* to obtain immediate feedback on the business risks associated with a IT system.
 
 # Principles
 * All has the responsibility of quality
-  * Everyone is encouraged to develop an understanding of the requirements and what testing is required. 
-  * Everyone is supported to perform testing, through exploration or by executing test automation. 
-  * Everyone responds to problems rapidly, whether reported by an individual or by the CI/CD pipeline. 
+  * All team members is encouraged to develop an understanding of the requirements and what testing is required. 
+  * All team members is supported to perform testing, through exploration or by executing test automation. 
+  * All team members responds to problems rapidly, whether reported by an individual or by the CI/CD pipeline. 
   * The test automation tools that are use should bee using should automate in the same language as development
-  * The test automation too should be integration in the development environment.
-  * Easy to to integrate in the CD/CI pipleline
-  * Select Tool the are use by many and have a community that developed
-  * We use peer reviews of our proposed changes to gain whatever assurance is needed that our changes will operate as designed. 
-  * We automate as much of the quality checking typically performed by a QA or Information Security department as possible. 
-  * Instead of developers needing to request or schedule a test to be run, these tests can be performed on demand, enabling developers to 
-    quickly test their own code and even deploy those changes into production themselves.
+  * The test automation tools should be integration in the development environment.
+  * The test automation tools should be easy to to integrate in the CD/CI pipleline
+  * The test automation tool should be use in by many and has a large community that develope the tool
+  * Use peer reviews of our proposed changes to gain whatever assurance is needed that our changes will operate as designed. 
+  * All team members automate as much of the quality checking, that typically performed by a QA or Information Security department ,as possible. 
+  * Instead of team members needing to request or schedule a test to be run, these tests can be performed on demand by every team members, enabling team members to quickly test their own code and even deploy those changes into production themselves.
 
 ## Automation Manifesto
 Automated tests should be:
@@ -60,11 +60,26 @@ Contract Tests
 Component  Test
 Unit Tests
 
+
 Static Test
 Measure Code Quality
 
+Test strategy must be adapted to the teams competence. 
+What skills and experience have the team members?
+Who need the automation and why?
+What goals are you trying to achive?
+What is the greatest area of pain?
+What is the greates area of bordom?
+Can you get code deployed in order to test it?
+Do team members feel confident about changing the code?
+Start automation where there is bigest pain?
+How do we balance the need for automation with the costs?
+
+Continuose Integration running a robust test suite of unit tests is the first test toward automating other tests. Code that continually refactor for maintainability will help increase the ROI of automation. Refactoring cant happend without good unit test coverage. To find out the coverage one need a 
+
 # Tools
 Choises of tools is strategic descitions. To use the tool one needs huge investments in skill building. Once many test is written convering to a new tool needs huge investments. Automate tests should be scripted not recorded. As much as possible of the application should be tested in API not trough the GUI. 
+
 Compare to test that are recorded and/or test throu GUI are scripeted API test tools:
 + Robust
 + More Manitainable
@@ -81,7 +96,7 @@ Compared to recording gui test tools are Scripte GUI tests toolds:
 + GUI is the API
 + Mostly open source tools 
 
-* Make it easy for developers to write write tests witout needing to learn a new programming language.
+* Make it easy for developers to write write tests without needing to learn a new programming language.
 * Make it easy to test individual class and objects without having the rest of the application available
 * Make it easy to run tests or many test in a single action
 * Minimise the cost of running tests so progreammer are not discourace from running the existent tests.
@@ -96,10 +111,25 @@ Spring Boot
 Java
 API
 REST 
+Gradle as build tool
+Travis CI server
+Github 
+Pulumi
+
+The test tool should use Java or Javascript as their script language
+Mastering on tool at the time
+Use the  right tool for each need. The different test types need different tools.
+Want to maximise the test types that has the best ROI. Testability is dependent of the system architecture.
+If the system architecure is desinged for testability will the test automation be less expensive. Test that go through the GUI usally have the lowest ROI, because they are expensive to maintain.
+
+Acceptance tests at API level are not as inexpensive to automate as unit-level test and provide feedbakc a bit more slowly. With the right tool allow them to have a goog ROI. The fact that thees test is written in a language that the stakholders understand add to their value. 
 
 
 Measure Code Quality
 SonarCloud
+
+Refactoring
+Eclipse Refactoring
 
 
 Static Testing
