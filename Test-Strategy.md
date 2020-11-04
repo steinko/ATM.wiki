@@ -177,4 +177,5 @@ Selenium, Jets, JavaScript
 
 Formal Training
 On The job Training
+Retrospective/ Continuose Improvment
 
