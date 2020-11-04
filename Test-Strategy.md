@@ -81,6 +81,12 @@ Compared to recording gui test tools are Scripte GUI tests toolds:
 + GUI is the API
 + Mostly open source tools 
 
+* Make it easy for developers to write write tests witout needing to learn a new programming language.
+* Make it easy to test individual class and objects without having the rest of the application available
+* Make it easy to run tests or many test in a single action
+* Minimise the cost of running tests so progreammer are not discourace from running the existent tests.
+
+
 The test tools should be used in the 
 * Frontend 
 > React  
