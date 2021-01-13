@@ -43,11 +43,51 @@ software product is hard, time-consuming, and requires resources from another te
 team members will often build everything into the existing application in order to avoid
 suffering the new deployment penalty
 
+The righ arcitecture  depends on the deployment environment, business drivers, company culture, budgets, timeframes, developer skill set, and dozens of other factors. Everyone’s environment, situation, and problem is different, hence why architecture is so hard. In order to know what to develope must the stakeholders needs be expressed in requirments descibed by the arciitecure characteristieces described above. One part of architecure work is to find a architecture that fullfill the charatestics. The different characteriestices are depenedents on each other so one need to do trade-offs in order to fullfill the characterisichs.
 
-Increase Efficiency
+An architecture characteristic meets three criteria: 
+* Specifies a nondomain design consideration
+* Influences some structural aspect of the design
+Is critical or important to application success
 
-Decrease Time To Market
-The system must be maintainablility, te
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 1006-1007). O'Reilly Media. Kindle Edition. 
+
+
+
+Merges and Aquasition
+* Interorability
+* Scaleability
+* Adaptability
+
+
+
+Time To Market
+* deployability, 
+* testability,
+*  evolvability
+
+User satisfaction
+* Performance
+* Availability
+* Fault Tolerance
+* Testability
+* Deployability
+* Evolvability
+* Security
+
+Competetive Advanteges
+* Evolvability
+* Testability
+* Deployability
+* Scaleability
+* Availability
+* Fault tolerance
+
+Time and and Budget
+* Simplicity
+* Feasability
+
 
 Increase Productivity
 	•	Easye to to changes mainttainablity, 
@@ -61,13 +101,14 @@ Increase Visisbility
 	•	Progress
 	•	Repoort on  definition done 
 
-Increase Agility
 
 
 
 
 
-In order to know what to develope must the need be expressed in needs in requirments.
+
+In order to know what to develope must the stakeholders needs be expressed in requirments descibed by the arciitecure characteristieces described above. One part of architecure work is to find a architecture that fullfill the charatestics. The different characteriestices are depenedents on each other so one need to do trade-offs in order to fullfill the characterisichs.
+
 
 
 Want to develope the system in java.
