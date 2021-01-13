@@ -261,14 +261,15 @@ Solid Principles
 All code, configuration and documentation should be stored in a version controll system
 
 Layered Architecture
-  Presentation Layer  
-       (React /Javascript)
-       
-       
-Controll (REST)
-Service
-Domain
-Repository
+
+Presentaion Layer
+PresntationService Layer
+Controller Layer
+Service Layer
+Repository Layer
+Data Base Layar
+
+
 
 Compinents
 provides a clean separation of responsibilities
@@ -318,7 +319,12 @@ continued growth into the future.
 
 
 
-    3 Thired solution
+Tires
+Frontend tire
+Backend tire
+Database tire    
+
+
     Docker
        Deployabe
        Prodictive (Easuere 
@@ -348,7 +354,14 @@ MicroService
 
 Vise kall struktur
 
-
+Deployment 
+Igress
+Frontend Service
+Frontend Deployment
+Backend Service
+Backend Deployment
+Database Service
+Database Deployment
 
 Domain Model
 Deployment Model 
@@ -356,6 +369,10 @@ Impl
 
 
 ## Kubernetes Pattern
+Service Discovery
+Service Discovery Mechannisme
+  Load Balances
+  Ingress
 ## Microservice
 ### Prinicpels
 ### Arhitecture Pattern
