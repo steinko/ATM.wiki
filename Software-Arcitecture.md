@@ -267,7 +267,37 @@ PresntationService Layer
 Controller Layer
 Service Layer
 Repository Layer
-Data Base Layar
+Data Base Layer
+
+
+Deployability 1
+Elasticity 1
+Evolonary 1
+Fault tolerance 1
+Modularity 1
+Overall cost 5
+Performance 🎭 2
+Reliability 3
+Scaleability 1
+Simplicety 5
+Testability 2
+
+Overall cost and simplicity are the primary strengths of the layered architecture style. Being monolithic in nature, layered architectures don’t have the complexities associated with distributed architecture styles, are simple and easy to understand, and are relatively low cost to build and maintain. However, as a cautionary note, these ratings start to quickly diminish as monolithic layered architectures get bigger and consequently more complex. Both deployability and testability rate very low for this architecture style. Deployability rates low due to the ceremony of deployment (effort to deploy), high risk, and lack of frequent deployments. A simple three-line change to a class file in the layered architecture style requires the entire deployment unit to be redeployed, configuration changes, or other coding changes sneaking in alongside the original change. Furthermore, this simple three-line change is usually bundled with dozens of other changes, thereby increasing deployment risk even further (as well as increasing the frequency of deployment). The low testability rating also reflects this scenario; with a simple three-line change, most developers are not going to spend hours executing the entire regression test suite (even if such a thing were to exist in the first place), particularly along with dozens of other changes being made to the monolithic application at the same time. We gave testability a two-star rating (rather than one star) due to the ability to mock or stub components (or even an entire layer), which eases the overall testing effort. 
+Overall reliability rates medium (three stars) in this architecture style, mostly due to the lack of network traffic, bandwidth, and latency found in most distributed architectures. We only gave the layered architecture three stars for reliability because of the nature of the monolithic deployment, combined with the low ratings for testability (completeness of testing) and deployment risk. Elasticity and scalability rate very low (one star) for the layered architecture, primarily due to monolithic deployments and the lack of architectural modularity. Although it is possible to make certain functions within a monolith scale more than others, this effort usually requires very complex design techniques such as multithreading, internal messaging, and other parallel processing practices, techniques this Elasticity and scalability rate very low (one star) for the layered architecture, primarily due to monolithic deployments and the lack of architectural modularity. Although it is possible to make certain functions within a monolith scale more than others, this effort usually requires very complex design techniques such as multithreading, internal messaging, and other parallel processing practices, techniques this architecture isn’t well suited for. However, because the layered architecture is always a single system quantum due to the monolithic user interface, backend processing, and monolithic database, applications can only scale to a certain point based on the single quantum. Performance is always an interesting characteristic to rate for the layered architecture. We gave it only two stars because the architecture style simply does not lend itself to high-performance systems due to the lack of parallel processing, closed layering, and the sinkhole architecture anti-pattern. Like scalability, performance can be addressed through caching, multithreading, and the like, but it is not a natural characteristic of this architecture style; architects and developers have to work hard to make all this happen. Layered architectures don’t support fault tolerance due to monolithic deployments and the Layered architectures don’t support fault tolerance due to monolithic  and the lack of architectural modularity. If one small part of a layered architecture causes an out-of-memory condition to occur, the entire application unit is impacted and crashes. Furthermore, overall availability is impacted due to the high mean-time-to-recovery (MTTR) usually experienced by most monolithic applications, 
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 2702-2707). O'Reilly Media. Kindle Edition. 
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 2697-2703). O'Reilly Media. Kindle Edition. 
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 2692-2697). O'Reilly Media. Kindle Edition. 
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 2689-2696). O'Reilly Media. Kindle Edition. 
+
+Richards, Mark,Ford, Neal. Fundamentals of Software Architecture (Kindle Locations 2682-2688). O'Reilly Media. Kindle Edition. 
+
+ 
+
+ 
 
 
 
