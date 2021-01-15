@@ -1,7 +1,7 @@
 ## Test Strategy should answer the questions
 * What kind of test to automate?
 * What tools to use to automate them?
-* How to mange the text fixture?
+* How to mange the test fixture?
 * How to ensure that the system is easy to test?
 * How the tests interacts with the SUT?
 
@@ -11,6 +11,9 @@
 * to freqent find out the quality of the IT system 
 * to keeping the cost of testing to a minimum. 
 * to obtain immediate feedback on the business risks associated with a IT system.
+* to validate a application
+* to maintain a application
+* to eradicate defects
 
 # Principles
 * All has the responsibility of quality
@@ -62,13 +65,16 @@ Automated in same programming language as use for developmemt.
 These test should be develope in a cooperation beween stakholders and team members
 Exeutable Spesification 
 
-### Test of the functionality by testing the REST API
+### API Testing
 API testing is a type of software testing that involves testing application programming interfaces (APIs) directly to determine if they meet expectations for 
 
 * functionality
 * reliability 
 * performance
 * security
+
+#### Functional Tesing
+Functional testing is simply a test of functions in the API . These functions is tested in scenarios to ensure that the API fullfill the API spesification.
 
 Contract Tests
 Component  Test
