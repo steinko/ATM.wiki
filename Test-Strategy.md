@@ -63,6 +63,13 @@ These test should be develope in a cooperation beween stakholders and team membe
 Exeutable Spesification 
 
 ### Test of the functionality by testing the REST API
+API testing is a type of software testing that involves testing application programming interfaces (APIs) directly to determine if they meet expectations for 
+
+* functionality
+* reliability 
+* performance
+* security
+
 Contract Tests
 Component  Test
 Unit Tests
