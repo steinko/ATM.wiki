@@ -227,7 +227,8 @@ Compoent cohesion principles
 
 Focus on REP and CRP . To many components are impacted when simple changes are made.
 Focus on CCP and REP To many uneeded relases to be generated.
-* Follow the [AWS Principles for well arcitected](https://docs.aws.amazon.com/wellarchitected/latest/framework/general-design-principles.html)  
+* Follow the [AWS Principles for well arcitected](https://docs.aws.amazon.com/wellarchitected/latest/framework/general-design-principles.html)
+* Follow the  [Desing Principles](https://docs.aws.amazon.com/wellarchitected/latest/framework/oe-design-principles.html) of AWS principles of well archiected   
 
 
 
