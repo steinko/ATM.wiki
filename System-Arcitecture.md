@@ -1,23 +1,27 @@
-Software Architecture ATM
+IT System Architecture ATM
 
 
 ## Purpose of the document
 
-This documnet decribes the software architectur, how the architecure fullfill the requirments and how the system architecture impacts the development,deployment and operation of the ATM IT system.
+This documnet decribes the IT system architectur, how the architecure fullfill the requirments and how the IT system architecture impacts the development, deployment and operation of the ATM IT system.
 
-## Goal of Software Arcitecture
+## Goal of IT System Arcitecture
 To minimize the lifetime cost of the IT system. To maximise the team members productivity.
 Easy to understand
 Easy to develop
 Easy to maintain 
 Easy to deploy
+Easy to fullfill stakolder needs with IT system
+Easy to fullfill requirments with the IT system
+Esay to verify the IT capabilities of the IT system
+Easy to obtain buisness values of the IT system
 
 ## Introduction
 
-Software Architecture represents the significant desing descision that shape a IT system where significant in is measured in cost of change. 
+IT System Architecture represents the significant descision that shape a IT system where significant in is measured in cost of change. 
 The measure to structural quality is the measure of effort required to meet the needs of the stakeholders. If the effort is low and stays low throughout the lifetime of the system, the design is good. If that effort grows with each new release, the design is bad.
 
-Architecture of a software product is shaped by those that developed, deploy and operate it. The purpose of the shape is to facilitate the development,  deployment, and operation of the IT system. The form of that shape is the division of that IT system into components, the arrangment of those component, and the way inn those component communicate communicate with each other. 
+Architecture of a IT system is shaped by those that developed, deploy and operate it. The purpose of the shape is to facilitate the development, deployment, operation and information feedback of the IT system. The form of that shape is the division of that IT system into components, the arrangment of those component, and the way inn those component communicate communicate with each other. 
 The strategy is to leave as many options open as possible, for as long as possible.
 
 The ATM system will be an enterprise IT system. Enterprise IT system are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data.
@@ -65,7 +69,7 @@ Merges and Aquasition
 Time To Market
 * deployability, 
 * testability,
-*  evolvability
+* evolvability
 
 User satisfaction
 * Performance
@@ -223,7 +227,7 @@ Compoent cohesion principles
 
 Focus on REP and CRP . To many components are impacted when simple changes are made.
 Focus on CCP and REP To many uneeded relases to be generated.
-
+* Follow the [AWS Principles for well arcitected](https://docs.aws.amazon.com/wellarchitected/latest/framework/general-design-principles.html)  
 
 
 
